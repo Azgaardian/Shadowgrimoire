@@ -1,0 +1,18 @@
+## Interface: 11200
+## Author: Azgaardian
+## Title: Shadowgrimoire |cff007fff -Ace-|r
+## Notes: Turtle Port for Necrocomicon
+## DefaultState:
+## Dependencies: Ace, Timex
+## OptionalDeps: CompostLib, Metrognome
+## SavedVariables: ShadowgrimoireDB
+
+Metrognome\MetrognomeLib.lua
+CompostLib\CompostLib.lua
+
+Shadowgrimoire.xml
+#ShadowgrimoireLocals_deDE.lua
+#ShadowgrimoireLocals_frFR.lua
+#ShadowgrimoireLocals_esES.lua
+ShadowgrimoireLocals.lua
+Shadowgrimoire.lua
